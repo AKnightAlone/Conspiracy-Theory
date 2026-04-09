@@ -1,0 +1,1 @@
+Structural descriptions of what exists.
